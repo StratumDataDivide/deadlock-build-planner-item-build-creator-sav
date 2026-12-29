@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stratumdatadivide.github.io/deadlock-build-planner-item-build-creator-sav/sitemap.xml
